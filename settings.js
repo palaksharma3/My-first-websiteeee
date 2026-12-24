@@ -39,6 +39,12 @@ window.PORTFOLIO = {
   },
   achievements: [
     {
+      period: 'IITB Techfest 2026',
+      title: 'Namma Space',
+      result: 'National finalist',
+      description: 'Selected for the offline Round 3 finals at IIT Bombay Techfest, hosted by Juspay. Built an interactive 3D Gaussian Splatting spatial reconstruction and navigation prototype with custom A* pathfinding and POI tagging.'
+    },
+    {
       period: 'Tryst 2026',
       title: 'Stratazenith',
       result: '1st place',
